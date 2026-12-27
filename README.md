@@ -1,5 +1,7 @@
 ﻿# KernelSU 充电模块 (Xiaomi 13 Pro / nuwa 首发, 通用适配设计)
 
+> 📦 收录于 [rooted-modules](https://github.com/buliugu-labs/rooted-modules) —— Android root 模块合集索引
+
 ## charge_power_limit v1.4 — 充电电流限制
 - 阀门: `/sys/class/power_supply/battery/constant_charge_current` (电池侧恒流上限, µA)
 - 学习模式: 首次安装只读采样不干预, 库仑积分估算真实容量, 换机自动适配
