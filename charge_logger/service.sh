@@ -318,7 +318,7 @@ else
   echo "=== no wake_lock node, doze gaps possible" >>"$LOG" 2>/dev/null
 fi
 
-emit "{\"ts\":$(ts),\"dt\":\"$(dt)\",\"ev\":\"boot\",\"ver\":\"2.0\",\"up\":$(cut -d. -f1 /proc/uptime)}"
+emit "{\"ts\":$(ts),\"dt\":\"$(dt)\",\"ev\":\"boot\",\"ver\":\"1.0\",\"up\":$(cut -d. -f1 /proc/uptime)}"
 
 PREV_FOCUS=""
 DBC=-1
@@ -402,6 +402,8 @@ inner_loop() {
       bput ctype "\"$(jesc "$b_ctype")\""
       bput uvbus "$(jnum "$b_uvb")"
       bput iusb "$(jnum "$b_iusb")"
+      bput utype "\"$(jesc "$b_utype")\""
+      bput ccl "$(jnum "$b_ccl")"
       bput rt "\"$(jesc "$b_rt")\""
       bput fcm "$(jnum "$b_fcm")"
       jput batt "{$bj}"

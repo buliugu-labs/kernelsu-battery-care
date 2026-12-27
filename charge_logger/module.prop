@@ -1,6 +1,6 @@
 id=charge_logger
 name=sys_logger 系统黑匣子
-version=v2.0
-versionCode=6
-author=OpenCode
-description=v2.0 系统黑匣子: charge_logger 原地升级——v1.4 电池日志/告警原样保留; 新增 blackbox.jsonl 双层遥测(快档 sysfs/proc: cpu/mem/zram/gpu/therm/batt, 中档 dumpsys: wake/rot/focus/wifi/cell/light) + 事件档(boot/前台切换/dropbox 崩溃·ANR); blackbox.conf 模块化可选, JSONL 轮转导出, 双机兼容(无卡 cell=null)。
+version=v1.0
+versionCode=1
+author=Buliugu × Qwen4-35B
+description=v1.0: 系统黑匣子独立成军(原 charge_logger 演进): blackbox.jsonl 双层遥测(快档 sysfs/proc: cpu/mem/zram/gpu/therm/batt, 中档 dumpsys: wake/rot/focus/wifi/cell/light) + 事件档(boot/前台切换/dropbox 崩溃·ANR); 手风琴 WebUI(记录开关/全选/火花线); v1.4 电池日志/告警原样保留; 双机兼容(无卡 cell=null); 署名 Buliugu × Qwen4-35B。
